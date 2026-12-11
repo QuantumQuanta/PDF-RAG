@@ -18,7 +18,8 @@ def chunk_document(
         keep_separator="end",
     )
     chunks = splitter.split_documents(pages)
-    chunks = [c for c in chunks if len(c.page_content.strip()) >= 50]
+    # chunks = [c for c in chunks if len(c.page_content.strip()) >= 50]
+    chunks = [c for c in chunks if len(" ".join(c.page_content.split())) >= 50]
     for i, chunk in enumerate(chunks):
         chunk.metadata ={
             "source" : os.path.basename(chunk.metadata.get("source","")),
