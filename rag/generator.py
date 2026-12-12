@@ -9,7 +9,7 @@ from rag.retriever import clean_query
 
 load_dotenv()
 
-LLM_MODEL = "openai/gpt-oss-120b" #"llama-3.3-70b-versatile"
+LLM_MODEL = "openai/gpt-oss-120b"
 
 NOT_FOUND = "I could not find that in the document."
 PROMPT = ChatPromptTemplate.from_messages([
