@@ -2,6 +2,8 @@
 
 A simple, readable RAG (Retrieval-Augmented Generation) app. Upload a PDF, ask questions, and get answers grounded in the document, with page citations.
 
+![Demo of PDF-RAG: upload, ask, get page-cited answers](demo.gif)
+
 ## Features
 
 - Upload PDFs up to **300 MB**
